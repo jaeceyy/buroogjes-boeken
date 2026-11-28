@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,600;1,600&display=swap");
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+@theme {
+  /* Fonts */
+  --font-display: "Fraunces", serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  /* Primitives */
+  --color-paper: #F5F1EA;      --color-paper-deep: #EAE3D6;
+  --color-ink: #16130F;        --color-ink-soft: #5E574D;   --color-line: #D6CEBF;
+  --color-coral: #EE5A3A;      --color-coral-soft: #FCE1D9;
+  --color-cobalt: #2E46E6;     --color-cobalt-soft: #DDE2FF;
+  --color-sunny: #F7C843;      --color-sunny-soft: #FDF1C7;
+  --color-mint: #5FD3B0;       --color-mint-soft: #D7F5EC;
+  --color-bubblegum: #F49AC6;  --color-bubblegum-soft: #FDE3EF;
+  --color-lilac: #B8A7F2;      --color-leaf: #5FA046;       --color-tangerine: #F28C28;
+
+  /* Semantic (gebruik deze in componenten) */
+  --color-canvas: var(--color-paper);
+  --color-surface: #FFFFFF;
+  --color-book: var(--color-sunny);
+  --color-author: var(--color-bubblegum);
+  --color-genre: var(--color-mint);
+  --color-success: var(--color-mint);
+  --color-error: var(--color-coral);
+  --color-warning: var(--color-sunny);
+
+  /* Shape */
+  /* Radius: alleen rounded-xl (12px) en rounded-full, Tailwind defaults */
+  --shadow-hard-sm: 2px 2px 0 var(--color-ink);
+  --shadow-hard: 4px 4px 0 var(--color-ink);
+}
+
+body { @apply bg-canvas text-ink font-sans antialiased; }
