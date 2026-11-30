@@ -1,11 +1,11 @@
 import type { ChangeEventHandler, ReactNode } from "react";
 import TextInput from "./default_input";
 import Button from "./button";
-import Boeken_Sticker from "../assets/Alle_boeken_sticker.svg";
 
 type CollectionPageProps = {
   collection: string;
   title: ReactNode;
+  sticker: string;
   searchPlaceholder: string;
   actionLabel: string;
   onSearchChange?: ChangeEventHandler<HTMLInputElement>;
@@ -15,6 +15,7 @@ type CollectionPageProps = {
 export default function CollectionPage({
   collection,
   title,
+  sticker,
   searchPlaceholder,
   actionLabel,
   onSearchChange,
@@ -32,10 +33,10 @@ export default function CollectionPage({
             {title}
           </h1>
 
+          {/* Moet deze image nog dynamic maken */}
           <img
-            src={Boeken_Sticker}
+            src={sticker}
             alt=""
-            aria-hidden="true"
             className="h-9 w-9 shrink-0 object-contain sm:h-12 sm:w-12"
           />
         </div>
@@ -45,7 +46,6 @@ export default function CollectionPage({
         <div className="min-w-0 flex-1 lg:w-[270px] lg:flex-none">
           <TextInput
             type="search"
-            aria-label={searchPlaceholder}
             placeholder={searchPlaceholder}
             onChange={onSearchChange}
             className="h-[52px]"

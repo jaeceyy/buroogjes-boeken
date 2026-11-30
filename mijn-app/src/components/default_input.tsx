@@ -32,8 +32,6 @@ export default function DefaultInput({
       <input
         {...inputProps}
         id={inputId}
-        aria-invalid={Boolean(error)}
-        aria-describedby={message ? messageId : undefined}
         className={[
           "w-full min-w-0 rounded-xl border-2 px-4 py-3 text-base text-ink outline-none sm:text-base",
           "focus-visible:border-cobalt focus-visible:shadow-hard-sm",
@@ -53,7 +51,7 @@ export default function DefaultInput({
             error ? "text-coral" : "text-ink-soft"
         }`}
         >
-        {error && <CircleExclamationPoint size={20} strokeWidth={2.25} aria-hidden="true"/>}
+        {error && <CircleExclamationPoint size={20} strokeWidth={2.25}/>}
         {message}
         </p>
       )}
